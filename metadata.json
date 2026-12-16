@@ -1,0 +1,6 @@
+{
+  "name": "PustakaLink — Direktori Link, Kontak & Catatan",
+  "description": "Aplikasi manajemen link, direktori tempat atau kontak WhatsApp, dan catatan dengan tata letak dua panel, penyimpanan lokal offline IndexedDB, pratinjau web dalam halaman, dan riwayat aktivitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
